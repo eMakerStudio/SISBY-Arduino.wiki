@@ -9,20 +9,21 @@ The system is based on the idea described here: http://embedded.goprogramming.sp
 
 The organisation of this Repo right now:
 
-******master: ******
+********master: ********
 
 The basic version of the system which contains a tilt sensor, buzzer, GPS, and optional a camera.
-Code written in Arduino C.
+The Code is written in Arduino C.
 Then, there'll be 3 branches:
-******3G:******
+
+********3G:********
 
 Connect the project via 3g to Ubidots.
 
-******TTN:******
+********TTN:********
 
 Connect the project to the TTN (The Things Network) via LoRa.
 
-******RTOS:******
+********RTOS:********
 
 Code re-written to use the Real-Time-Library "FreeRTOS" for Arduino.
 
